@@ -5,6 +5,15 @@
     <link>https://github.com/BertayYldrm/Dark4More</link>
     <language>tr</language>
     <item>
+      <title>0.3.0</title>
+      <pubDate>Fri, 27 Nov 2026 03:48:41 GMT</pubDate>
+      <sparkle:version>49</sparkle:version>
+      <sparkle:shortVersionString>0.3.0</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+      <sparkle:releaseNotesLink>https://github.com/BertayYldrm/Dark4More-Releases/releases/tag/v0.3.0</sparkle:releaseNotesLink>
+      <enclosure url="https://github.com/BertayYldrm/Dark4More-Releases/releases/download/v0.3.0/Dark4More-0.3.0.dmg" length="7932658" type="application/octet-stream" sparkle:edSignature="VyAGkqtvdGKTk1OxQRT1xGN+6sEffGaQVxD8tFEyPae+buZjahbEhyfXVDg7nNRQ4g5jOP4rxASt2brFBvZJAg=="/>
+    </item>
+    <item>
       <title>0.2.2</title>
       <pubDate>Wed, 21 Oct 2026 00:58:59 GMT</pubDate>
       <sparkle:version>41</sparkle:version>
